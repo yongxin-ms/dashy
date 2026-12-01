@@ -127,11 +127,6 @@ sections:
     displayData:
       hideForGuests: false
     items:
-      - title: Portal
-        description: HomeLab dashy-portal
-        icon: dashy.png
-        url: http://homelab.lan:4000
-        target: newtab
       - title: VMware ESXi
         description: VM Management
         icon: vmware-workstation.png
@@ -149,10 +144,14 @@ sections:
         description: Docker Management
         icon: docker-moby.png
         url: http://homelab.lan:9003/
-      - title: Portainer debian
+      - title: Portainer Debian
         description: Docker Management
         icon: docker-moby.png
         url: http://debian.lan:9003/
+      - title: Portainer Ubuntu
+        description: Docker Management
+        icon: docker-moby.png
+        url: http://ubuntu.lan:9003/
       - title: PhpMyAdmin
         description: MySQL Management
         icon: mariadb.png
@@ -190,9 +189,17 @@ sections:
         icon: router.png
         url: http://10.0.0.251/cgi-bin/luci/
       - title: RBR 750
-        description: Router in Bed Room
+        description: Router in Living Room
         icon: netgear-orbi.png
-        url: http://192.168.88.1
+        url: http://10.0.0.248
+      - title: Orbi Satellite-1
+        description: Router in Bed Room1
+        icon: netgear-orbi.png
+        url: http://10.0.0.247
+      - title: Orbi Satellite-2
+        description: Router in Bed Room2
+        icon: netgear-orbi.png
+        url: http://10.0.0.246
       - title: DS-Home
         description: Synology Disk Station
         icon: synology-dsm.png
@@ -225,7 +232,6 @@ sections:
   - name: Widgets
     widgets:
       - type: joke
-        useProxy: true
         options:
           safeMode: true
           language: en
