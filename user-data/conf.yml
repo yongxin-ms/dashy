@@ -71,6 +71,10 @@ sections:
         description: Image and Video Hosting
         icon: chevereto.png
         url: https://i007.vip:15443/chevereto/
+      - title: Z-File
+        description: Simple File Management
+        icon: znc.png
+        url: https://i007.vip:15004
       - title: DS-Office
         description: Synology Disk Station
         icon: synology-dsm.png
@@ -168,10 +172,6 @@ sections:
         description: File Management
         icon: filebrowser.png
         url: http://homelab.lan:8007
-      - title: Z-File
-        description: Simple File Management
-        icon: znc.png
-        url: http://homelab.lan:8080
       - title: SMB 5024
         description: H3C Switch
         icon: huawei.png
