@@ -186,7 +186,7 @@ sections:
       - title: RouterOS
         description: MikroTik Router OS
         icon: router.png
-        url: http://10.0.0.1
+        url: http://ros.lan
       - title: iStoreOS Openwrt
         description: Openwrt Router
         icon: router.png
