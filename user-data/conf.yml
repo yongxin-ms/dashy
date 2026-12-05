@@ -230,7 +230,7 @@ sections:
       - title: Subconverter
         description: Create clash sub
         icon: subarr.png
-        url: http://homelab.lan:58080/
+        url: http://homelab.lan:58080
         target: newtab
   - name: Widgets
     widgets:
