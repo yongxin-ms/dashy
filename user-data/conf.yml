@@ -7,7 +7,6 @@ pageInfo:
   navLinks:
     - title: Home
       path: /
-
 # Optional app settings and configuration
 appConfig:
   theme: fallout
@@ -53,7 +52,6 @@ appConfig:
   enableErrorReporting: false
   colCount: 4
   language: en
-
 # Main content - An array of sections, each containing an array of items
 sections:
   - name: Public
@@ -121,6 +119,11 @@ sections:
         description: Note-taking solution
         icon: memos.png
         url: https://i007.vip:16019
+        target: newtab
+      - title: Jenkins
+        description: Build great things at any scale
+        icon: jenkins.png
+        url: https://i007.vip:15018
         target: newtab
     displayData:
       sortBy: default
@@ -227,7 +230,7 @@ sections:
       - title: Subconverter
         description: Create clash sub
         icon: subarr.png
-        url: http://homelab.lan:58080/
+        url: http://homelab.lan:58080
         target: newtab
   - name: Widgets
     widgets:
