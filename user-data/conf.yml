@@ -134,6 +134,11 @@ sections:
     displayData:
       hideForGuests: false
     items:
+      - title: Dashy-portal
+        description: portal
+        icon: dashy.png
+        url: http://homelab.lan:4000/
+        target: newtab
       - title: Webmin
         description: System Administration
         icon: webmin.png
@@ -214,6 +219,11 @@ sections:
         description: Openwrt Router
         icon: router.png
         url: http://10.0.0.251/cgi-bin/luci/
+      - title: R6300
+        description: NetGear R6300 V1
+        icon: router.png
+        url: http://10.0.0.250
+        target: newtab
       - title: RBR 750
         description: Router in Living Room
         icon: netgear-orbi.png
@@ -230,11 +240,6 @@ sections:
         description: Bose Speakers
         icon: laudspeaker.png
         url: http://10.0.0.249
-        target: newtab
-      - title: R6300
-        description: NetGear R6300 V1
-        icon: router.png
-        url: http://10.0.0.250
         target: newtab
   - name: Widgets
     widgets:
