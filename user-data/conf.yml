@@ -249,5 +249,9 @@ sections:
           language: en
           category: Programming
       - type: public-ip
+      - type: iframe
+        options:
+          url: https://i007.vip:15020/esxi-temp.html
+          frameHeight: 180
     items: []
 pages: []
