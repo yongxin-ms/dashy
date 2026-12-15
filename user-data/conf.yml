@@ -134,15 +134,6 @@ sections:
     displayData:
       hideForGuests: false
     items:
-      - title: VMware ESXi
-        description: VM Management
-        icon: vmware-workstation.png
-        url: https://esxi.lan
-      - title: PiKVM
-        description: PPtech PiKVM
-        icon: pikvm.png
-        url: https://pikvm.lan
-        target: newtab
       - title: Webmin
         description: System Administration
         icon: webmin.png
@@ -175,6 +166,38 @@ sections:
         description: File Management
         icon: filebrowser.png
         url: http://homelab.lan:8007
+      - title: DS-Home
+        description: Synology Disk Station
+        icon: synology-dsm.png
+        url: http://10.0.0.4:5000
+      - title: AfterTouch
+        description: Bose ST30II Management
+        icon: laudspeaker.png
+        url: http://10.0.0.6:8001/app
+        target: newtab
+      - title: Emby
+        description: Media Server
+        icon: emby.png
+        url: http://homelab.lan:8096
+        target: newtab
+      - title: Subconverter
+        description: Create clash sub
+        icon: subarr.png
+        url: http://homelab.lan:58080/
+        target: newtab
+  - name: Devices
+    displayData:
+      hideForGuests: false
+    items:
+      - title: VMware ESXi
+        description: VM Management
+        icon: vmware-workstation.png
+        url: https://esxi.lan
+      - title: PiKVM
+        description: PPtech PiKVM
+        icon: pikvm.png
+        url: https://pikvm.lan
+        target: newtab
       - title: SMB 5024
         description: H3C Switch
         icon: huawei.png
@@ -203,15 +226,6 @@ sections:
         description: Router in Bed Room2
         icon: netgear-orbi.png
         url: http://10.0.0.246
-      - title: DS-Home
-        description: Synology Disk Station
-        icon: synology-dsm.png
-        url: http://10.0.0.4:5000
-      - title: AfterTouch
-        description: Bose ST30II Management
-        icon: laudspeaker.png
-        url: http://10.0.0.6:8001/app
-        target: newtab
       - title: Bose Sound Touch 30 II
         description: Bose Speakers
         icon: laudspeaker.png
@@ -222,16 +236,6 @@ sections:
         icon: router.png
         url: http://10.0.0.250
         target: newtab
-      - title: Emby
-        description: Media Server
-        icon: emby.png
-        url: http://homelab.lan:8096
-        target: newtab
-      - title: Subconverter
-        description: Create clash sub
-        icon: subarr.png
-        url: http://homelab.lan:58080/
-        target: newtab
   - name: Widgets
     widgets:
       - type: joke
@@ -240,7 +244,5 @@ sections:
           language: en
           category: Programming
       - type: public-ip
-    items: []
-  - name: Devices
     items: []
 pages: []
