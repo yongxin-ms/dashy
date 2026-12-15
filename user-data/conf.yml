@@ -134,8 +134,8 @@ sections:
     displayData:
       hideForGuests: false
     items:
-      - title: Dashy-portal
-        description: portal
+      - title: Dashy
+        description: A self-hostable personal dashboard
         icon: dashy.png
         url: http://homelab.lan:4000/
         target: newtab
