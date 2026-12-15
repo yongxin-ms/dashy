@@ -73,10 +73,6 @@ sections:
         description: Simple File Management
         icon: znc.png
         url: https://i007.vip:15004
-      - title: DS-Office
-        description: Synology Disk Station
-        icon: synology-dsm.png
-        url: https://i007.vip:13001
       - title: Gogs
         description: Self-hosted Git service
         icon: gogs.png
@@ -171,10 +167,6 @@ sections:
         description: File Management
         icon: filebrowser.png
         url: http://homelab.lan:8007
-      - title: DS-Home
-        description: Synology Disk Station
-        icon: synology-dsm.png
-        url: http://10.0.0.4:5000
       - title: AfterTouch
         description: Bose ST30II Management
         icon: laudspeaker.png
@@ -211,6 +203,14 @@ sections:
         description: HW Modem
         icon: huawei.png
         url: http://192.168.1.1/cu.html
+      - title: DS-Office
+        description: Synology Disk Station
+        icon: synology-dsm.png
+        url: https://i007.vip:13001
+      - title: DS-Home
+        description: Synology Disk Station
+        icon: synology-dsm.png
+        url: http://10.0.0.4:5000
       - title: RouterOS
         description: MikroTik Router OS
         icon: router.png
