@@ -241,4 +241,6 @@ sections:
           category: Programming
       - type: public-ip
     items: []
+  - name: Devices
+    items: []
 pages: []
