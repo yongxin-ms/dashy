@@ -56,6 +56,10 @@ appConfig:
 sections:
   - name: Public
     items:
+      - title: Homelab Architecture
+        description: Made by Claude Duet
+        icon: homelable.png
+        url: https://i007.vip:15443/home-network/
       - title: Reference
         description: WordPress
         icon: wordpress.png
