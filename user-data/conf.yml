@@ -186,6 +186,10 @@ sections:
         icon: subarr.png
         url: http://homelab.lan:58080/
         target: newtab
+      - title: Zabbix
+        description: Open-source Monitoring
+        icon: zabbix.png
+        url: http://homelab.lan:8091/
   - name: Devices
     displayData:
       hideForGuests: false
