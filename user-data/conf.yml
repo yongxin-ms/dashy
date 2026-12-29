@@ -190,6 +190,10 @@ sections:
         description: Open-source Monitoring
         icon: zabbix.png
         url: http://homelab.lan:8091/
+      - title: clip9
+        description: Cross-device clipboard and file transfer.
+        icon: clipdrop.png
+        url: http://homelab.lan:9501/?mode=timeline
   - name: Devices
     displayData:
       hideForGuests: false
