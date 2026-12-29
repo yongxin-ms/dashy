@@ -253,10 +253,14 @@ sections:
         icon: laudspeaker.png
         url: http://10.0.0.249
         target: newtab
-      - title: AudioCubePro
+      - title: Audio Cube Pro LAN
         description: AirPlay2 Audio Device
         icon: airplayaudio.png
         url: http://10.0.0.243
+      - title: Audio Cube Pro WIFI
+        description: AirPlay2 Audio Device
+        icon: airplayaudio.png
+        url: http://10.0.0.244
   - name: Widgets
     widgets:
       - type: joke
