@@ -231,11 +231,6 @@ sections:
         description: Openwrt Router
         icon: router.png
         url: http://10.0.0.251/cgi-bin/luci/
-      - title: R6300
-        description: NetGear R6300 V1
-        icon: router.png
-        url: http://10.0.0.250
-        target: newtab
       - title: RBR 750
         description: Router in Living Room
         icon: netgear-orbi.png
